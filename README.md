@@ -22,7 +22,9 @@ sudo apt-get install libcurl4-openssl-dev
 
 ## Compilation
 ```bash
-gcc -o downloader downloader.c -lcurl -lpthread
+make
+# or manually:
+gcc -o downloader HW01.c -lcurl -lpthread
 ```
 
 ## Usage
