@@ -1,0 +1,10 @@
+# Build output
+downloader
+*.o
+
+# Downloaded test files
+*.mp4
+*.part
+
+# OS / editor
+.DS_Store
